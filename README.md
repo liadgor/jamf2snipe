@@ -1,0 +1,1 @@
+# jamf2snipe
